@@ -1,0 +1,57 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">grifap dashboard preview</title>
+  <desc id="desc">A preview of the grifap risk dashboard with navigation, metrics, charts, and a taxpayer risk table.</desc>
+  <rect width="1280" height="720" fill="#F4F7FB"/>
+  <rect x="0" y="0" width="280" height="720" fill="#FFFFFF"/>
+  <rect x="279" y="0" width="1" height="720" fill="#D9E2EF"/>
+  <circle cx="54" cy="56" r="24" fill="#0B4EA2"/>
+  <path d="M54 38L70 45V57C70 67 63 74 54 78C45 74 38 67 38 57V45L54 38Z" fill="#FFFFFF"/>
+  <text x="92" y="54" fill="#111827" font-family="Inter, Arial" font-size="24" font-weight="800">grifap</text>
+  <text x="92" y="77" fill="#4B5563" font-family="Inter, Arial" font-size="13">risk-analyst</text>
+  <rect x="18" y="132" width="244" height="48" rx="8" fill="#0B4EA2"/>
+  <text x="68" y="162" fill="#FFFFFF" font-family="Inter, Arial" font-size="15" font-weight="700">Risk Dashboard</text>
+  <rect x="18" y="190" width="244" height="48" rx="8" fill="#FFFFFF"/>
+  <text x="68" y="220" fill="#4B5563" font-family="Inter, Arial" font-size="15">Data Upload</text>
+  <rect x="18" y="248" width="244" height="48" rx="8" fill="#FFFFFF"/>
+  <text x="68" y="278" fill="#4B5563" font-family="Inter, Arial" font-size="15">Forecast</text>
+  <text x="328" y="64" fill="#111827" font-family="Inter, Arial" font-size="34" font-weight="800">Risk Dashboard</text>
+  <text x="328" y="92" fill="#4B5563" font-family="Inter, Arial" font-size="15">Live risk scoring across returns, e-way bills, ANPR, and peer anomalies.</text>
+  <rect x="328" y="124" width="208" height="112" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="350" y="158" fill="#4B5563" font-family="Inter, Arial" font-size="14">Taxpayers monitored</text>
+  <text x="350" y="204" fill="#111827" font-family="Inter, Arial" font-size="38" font-weight="800">8</text>
+  <rect x="560" y="124" width="208" height="112" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="582" y="158" fill="#4B5563" font-family="Inter, Arial" font-size="14">High priority</text>
+  <text x="582" y="204" fill="#111827" font-family="Inter, Arial" font-size="38" font-weight="800">3</text>
+  <rect x="792" y="124" width="208" height="112" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="814" y="158" fill="#4B5563" font-family="Inter, Arial" font-size="14">Average risk</text>
+  <text x="814" y="204" fill="#111827" font-family="Inter, Arial" font-size="38" font-weight="800">52</text>
+  <rect x="1024" y="124" width="208" height="112" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="1046" y="158" fill="#4B5563" font-family="Inter, Arial" font-size="14">Estimated exposure</text>
+  <text x="1046" y="204" fill="#111827" font-family="Inter, Arial" font-size="28" font-weight="800">₹4.2Cr</text>
+  <rect x="328" y="264" width="420" height="236" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="350" y="300" fill="#111827" font-family="Inter, Arial" font-size="18" font-weight="800">Risk distribution</text>
+  <rect x="364" y="406" width="46" height="58" rx="6" fill="#B42318"/>
+  <rect x="452" y="378" width="46" height="86" rx="6" fill="#C2410C"/>
+  <rect x="540" y="344" width="46" height="120" rx="6" fill="#B7791F"/>
+  <rect x="628" y="316" width="46" height="148" rx="6" fill="#067647"/>
+  <line x1="350" y1="464" x2="704" y2="464" stroke="#D9E2EF"/>
+  <rect x="772" y="264" width="460" height="236" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="794" y="300" fill="#111827" font-family="Inter, Arial" font-size="18" font-weight="800">Sector-state risk heat map</text>
+  <rect x="820" y="340" width="36" height="36" rx="5" fill="#B42318"/>
+  <rect x="894" y="340" width="36" height="36" rx="5" fill="#C2410C"/>
+  <rect x="968" y="340" width="36" height="36" rx="5" fill="#B7791F"/>
+  <rect x="1042" y="340" width="36" height="36" rx="5" fill="#067647"/>
+  <rect x="1116" y="340" width="36" height="36" rx="5" fill="#0B4EA2"/>
+  <rect x="894" y="408" width="36" height="36" rx="5" fill="#B42318"/>
+  <rect x="1042" y="408" width="36" height="36" rx="5" fill="#C2410C"/>
+  <rect x="328" y="528" width="904" height="144" rx="8" fill="#FFFFFF" stroke="#D9E2EF"/>
+  <text x="350" y="563" fill="#111827" font-family="Inter, Arial" font-size="18" font-weight="800">Taxpayer risk queue</text>
+  <rect x="350" y="584" width="860" height="1" fill="#D9E2EF"/>
+  <text x="350" y="615" fill="#4B5563" font-family="Inter, Arial" font-size="13" font-weight="700">Taxpayer</text>
+  <text x="650" y="615" fill="#4B5563" font-family="Inter, Arial" font-size="13" font-weight="700">State</text>
+  <text x="840" y="615" fill="#4B5563" font-family="Inter, Arial" font-size="13" font-weight="700">Risk</text>
+  <text x="350" y="650" fill="#111827" font-family="Inter, Arial" font-size="14">Saurashtra Petrochem Traders</text>
+  <text x="650" y="650" fill="#111827" font-family="Inter, Arial" font-size="14">Gujarat</text>
+  <rect x="840" y="631" width="50" height="26" rx="13" fill="#B42318"/>
+  <text x="858" y="649" fill="#FFFFFF" font-family="Inter, Arial" font-size="12" font-weight="800">88</text>
+</svg>
